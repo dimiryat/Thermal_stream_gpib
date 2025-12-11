@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 9.00
+# Visual C++ Express 2005
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Thermal_stream_gpib", "Thermal_stream_gpib.vcproj", "{2915226E-52A3-4273-9F61-39AE1FEA454E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2915226E-52A3-4273-9F61-39AE1FEA454E}.Debug|Win32.ActiveCfg = Debug|Win32
+		{2915226E-52A3-4273-9F61-39AE1FEA454E}.Debug|Win32.Build.0 = Debug|Win32
+		{2915226E-52A3-4273-9F61-39AE1FEA454E}.Release|Win32.ActiveCfg = Release|Win32
+		{2915226E-52A3-4273-9F61-39AE1FEA454E}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
